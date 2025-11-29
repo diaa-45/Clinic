@@ -1,0 +1,24 @@
+<div class="card">
+    <h4>Today's Appointments</h4>
+    <table *ngIf="appointments?.length" style="width:100%; border-collapse:collapse">
+      <thead>
+        <tr>
+          <th style="text-align:left; padding:6px">#</th>
+          <th style="text-align:left; padding:6px">Patient</th>
+          <th style="text-align:left; padding:6px">Start</th>
+          <th style="text-align:left; padding:6px">End</th>
+          <th style="text-align:left; padding:6px">Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let a of appointments; let i = index">
+          <td style="padding:6px">{{i+1}}</td>
+          <td style="padding:6px">{{a.patientId}}</td>
+          <td style="padding:6px">{{a.startTime}}</td>
+          <td style="padding:6px">{{a.endTime}}</td>
+          <td style="padding:6px">{{a.status}}</td>
+        </tr>
+      </tbody>
+    </table>
+    <div *ngIf="!appointments?.length">No appointments</div>
+  </div>

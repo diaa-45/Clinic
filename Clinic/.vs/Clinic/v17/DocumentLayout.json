@@ -1,0 +1,113 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\deyaa\\Desktop\\Clinic Full stack Task\\Clinic\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1348CD5F-B867-415B-A48E-BD28E236459C}|Clinic\\Clinic.csproj|c:\\users\\deyaa\\desktop\\clinic full stack task\\clinic\\clinic\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1348CD5F-B867-415B-A48E-BD28E236459C}|Clinic\\Clinic.csproj|solutionrelative:clinic\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1348CD5F-B867-415B-A48E-BD28E236459C}|Clinic\\Clinic.csproj|c:\\users\\deyaa\\desktop\\clinic full stack task\\clinic\\clinic\\data\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1348CD5F-B867-415B-A48E-BD28E236459C}|Clinic\\Clinic.csproj|solutionrelative:clinic\\data\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1348CD5F-B867-415B-A48E-BD28E236459C}|Clinic\\Clinic.csproj|c:\\users\\deyaa\\desktop\\clinic full stack task\\clinic\\clinic\\controllers\\appointmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1348CD5F-B867-415B-A48E-BD28E236459C}|Clinic\\Clinic.csproj|solutionrelative:clinic\\controllers\\appointmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1348CD5F-B867-415B-A48E-BD28E236459C}|Clinic\\Clinic.csproj|c:\\users\\deyaa\\desktop\\clinic full stack task\\clinic\\clinic\\services\\appointmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1348CD5F-B867-415B-A48E-BD28E236459C}|Clinic\\Clinic.csproj|solutionrelative:clinic\\services\\appointmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1348CD5F-B867-415B-A48E-BD28E236459C}|Clinic\\Clinic.csproj|c:\\users\\deyaa\\desktop\\clinic full stack task\\clinic\\clinic\\dtos\\createappointmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1348CD5F-B867-415B-A48E-BD28E236459C}|Clinic\\Clinic.csproj|solutionrelative:clinic\\dtos\\createappointmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SeedData.cs",
+              "DocumentMoniker": "C:\\Users\\deyaa\\Desktop\\Clinic Full stack Task\\Clinic\\Clinic\\Data\\SeedData.cs",
+              "RelativeDocumentMoniker": "Clinic\\Data\\SeedData.cs",
+              "ToolTip": "C:\\Users\\deyaa\\Desktop\\Clinic Full stack Task\\Clinic\\Clinic\\Data\\SeedData.cs",
+              "RelativeToolTip": "Clinic\\Data\\SeedData.cs",
+              "ViewState": "AgIAABYAAABAhZmZmRkUwCYAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T16:25:50.51Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppointmentsController.cs",
+              "DocumentMoniker": "C:\\Users\\deyaa\\Desktop\\Clinic Full stack Task\\Clinic\\Clinic\\Controllers\\AppointmentsController.cs",
+              "RelativeDocumentMoniker": "Clinic\\Controllers\\AppointmentsController.cs",
+              "ToolTip": "C:\\Users\\deyaa\\Desktop\\Clinic Full stack Task\\Clinic\\Clinic\\Controllers\\AppointmentsController.cs",
+              "RelativeToolTip": "Clinic\\Controllers\\AppointmentsController.cs",
+              "ViewState": "AgIAADIAAAAAkpmZmZkGwDgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T16:22:26.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CreateAppointmentDto.cs",
+              "DocumentMoniker": "C:\\Users\\deyaa\\Desktop\\Clinic Full stack Task\\Clinic\\Clinic\\DTOs\\CreateAppointmentDto.cs",
+              "RelativeDocumentMoniker": "Clinic\\DTOs\\CreateAppointmentDto.cs",
+              "ToolTip": "C:\\Users\\deyaa\\Desktop\\Clinic Full stack Task\\Clinic\\Clinic\\DTOs\\CreateAppointmentDto.cs",
+              "RelativeToolTip": "Clinic\\DTOs\\CreateAppointmentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T16:19:03.184Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppointmentService.cs",
+              "DocumentMoniker": "C:\\Users\\deyaa\\Desktop\\Clinic Full stack Task\\Clinic\\Clinic\\Services\\AppointmentService.cs",
+              "RelativeDocumentMoniker": "Clinic\\Services\\AppointmentService.cs",
+              "ToolTip": "C:\\Users\\deyaa\\Desktop\\Clinic Full stack Task\\Clinic\\Clinic\\Services\\AppointmentService.cs",
+              "RelativeToolTip": "Clinic\\Services\\AppointmentService.cs",
+              "ViewState": "AgIAAEwAAAAA1czMzMz0v1oAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T13:54:10.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\deyaa\\Desktop\\Clinic Full stack Task\\Clinic\\Clinic\\Program.cs",
+              "RelativeDocumentMoniker": "Clinic\\Program.cs",
+              "ToolTip": "C:\\Users\\deyaa\\Desktop\\Clinic Full stack Task\\Clinic\\Clinic\\Program.cs",
+              "RelativeToolTip": "Clinic\\Program.cs",
+              "ViewState": "AgIAABQAAACg+P///78twCAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T17:12:24.404Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

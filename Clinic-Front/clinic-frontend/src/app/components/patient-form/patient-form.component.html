@@ -1,0 +1,18 @@
+<div class="card">
+    <h4>Patient Bio</h4>
+    <form [formGroup]="form" (ngSubmit)="onSubmit()">
+      <div style="margin-bottom:8px">
+        <input formControlName="name" placeholder="Name" style="padding:8px; width:100%" />
+      </div>
+      <div style="display:flex; gap:8px; margin-bottom:8px">
+        <input type="date" formControlName="birthDate" style="padding:8px; flex:1" />
+        <input formControlName="phone" placeholder="Phone" style="padding:8px; flex:1" />
+      </div>
+      <div style="text-align:right">
+        <button type="submit" [disabled]="form.invalid" style="padding:8px 14px">Create Patient</button>
+      </div>
+    </form>
+    <div *ngIf="created" style="margin-top:8px; color:green">
+      Patient created — ID: {{created.id}} — {{created.name}}
+    </div>
+  </div>

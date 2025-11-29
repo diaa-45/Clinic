@@ -1,0 +1,17 @@
+<div class="card">
+    <h4>Available Slots</h4>
+    <div *ngIf="loading">Loading slots...</div>
+    <div *ngIf="!loading && slots?.length === 0">لا يوجد مواعيد متاحة</div>
+    <div *ngIf="!loading">
+      <span *ngFor="let s of slots" 
+            (click)="select(s)"
+            [class.slot]="true"
+            [class.disabled]="selected === s"
+            [title]="s">
+        {{s}}
+      </span>
+    </div>
+    <div style="margin-top:8px; text-align:right">
+      <button (click)="confirm()" [disabled]="!selected" style="padding:8px 12px">Confirm</button>
+    </div>
+  </div>
